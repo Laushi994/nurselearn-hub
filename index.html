@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="NurseLearn Hub helps healthcare students learn theory, practise clinical skills and prepare for assessments.">
+  <meta name="theme-color" content="#102c46">
+  <title>NurseLearn Hub | Learn. Practise. Grow.</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#" aria-label="NurseLearn Hub home">
+      <span class="brand-mark">N+</span><span>NurseLearn <b>Hub</b></span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+    <nav id="mainNav" aria-label="Main navigation">
+      <a href="#learn">Learn</a><a href="#practicals">Practicals</a><a href="#quiz">Quiz</a><a href="#about">About</a>
+    </nav>
+    <a class="header-cta" href="#learn">Explore lessons</a>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">A learning space for tomorrow's healthcare professionals</p>
+        <h1>Learn with purpose.<br><span>Practise with confidence.</span></h1>
+        <p class="hero-text">Clear explanations, clinical skills learning and knowledge checks for healthcare students around the world.</p>
+        <div class="hero-actions">
+          <a class="button primary" href="#learn">Explore learning</a>
+          <a class="button secondary" href="#practicals">Browse practical skills</a>
+        </div>
+        <div class="hero-note"><span class="pulse-dot"></span> Built for curious students and lifelong learners</div>
+      </div>
+      <div class="hero-art" aria-label="Healthcare learning illustration">
+        <div class="art-card card-top"><span class="art-icon">✚</span><div><b>Clinical knowledge</b><small>Build strong foundations</small></div></div>
+        <div class="art-circle"><span>+</span><div class="cross-line"></div><div class="cross-line vertical"></div></div>
+        <div class="art-card card-bottom"><span class="art-icon">✓</span><div><b>Skills & practice</b><small>Learn one step at a time</small></div></div>
+      </div>
+    </section>
+
+    <section class="trust-strip" aria-label="Platform features">
+      <div><b>01</b><span>Understand concepts</span></div>
+      <div><b>02</b><span>Explore clinical skills</span></div>
+      <div><b>03</b><span>Test your knowledge</span></div>
+      <div><b>04</b><span>Keep improving</span></div>
+    </section>
+
+    <section class="section" id="learn">
+      <div class="section-heading">
+        <div><p class="eyebrow">Start exploring</p><h2>Learning pathways</h2></div>
+        <p>Study essential healthcare subjects with structured, student-friendly resources.</p>
+      </div>
+      <label class="search-wrap"><span>⌕</span><input id="courseSearch" type="search" placeholder="Search subjects or topics..." aria-label="Search learning pathways"></label>
+      <div class="course-grid" id="courseGrid">
+        <article class="course-card" data-search="anatomy physiology body systems">
+          <div class="course-icon mint">♡</div><p class="card-kicker">FOUNDATION</p><h3>Anatomy & Physiology</h3><p>Explore the structure and functions of the human body.</p><a href="#coming-soon">Explore subject <span>→</span></a>
+        </article>
+        <article class="course-card" data-search="medical surgical nursing adult care">
+          <div class="course-icon blue">✚</div><p class="card-kicker">CLINICAL CARE</p><h3>Medical-Surgical Nursing</h3><p>Understand common conditions, assessment and patient care.</p><a href="#coming-soon">Explore subject <span>→</span></a>
+        </article>
+        <article class="course-card" data-search="pharmacology medicines drugs">
+          <div class="course-icon peach">⚕</div><p class="card-kicker">MEDICINES</p><h3>Pharmacology</h3><p>Learn medicine groups, safe-use principles and key concepts.</p><a href="#coming-soon">Explore subject <span>→</span></a>
+        </article>
+        <article class="course-card" data-search="microbiology infection prevention">
+          <div class="course-icon lilac">◉</div><p class="card-kicker">INFECTION & HEALTH</p><h3>Microbiology</h3><p>Discover microorganisms, infection and prevention principles.</p><a href="#coming-soon">Explore subject <span>→</span></a>
+        </article>
+        <article class="course-card" data-search="midwifery maternal newborn">
+          <div class="course-icon peach">✿</div><p class="card-kicker">MATERNAL HEALTH</p><h3>Midwifery</h3><p>Explore maternal, newborn and reproductive health topics.</p><a href="#coming-soon">Explore subject <span>→</span></a>
+        </article>
+        <article class="course-card" data-search="public community health">
+          <div class="course-icon mint">⌂</div><p class="card-kicker">POPULATION HEALTH</p><h3>Public & Community Health</h3><p>Learn health promotion, prevention and community care.</p><a href="#coming-soon">Explore subject <span>→</span></a>
+        </article>
+      </div>
+      <p class="empty-state" id="emptyState" hidden>No matching subjects. Try another search.</p>
+    </section>
+
+    <section class="practical-section" id="practicals">
+      <div class="section-heading">
+        <div><p class="eyebrow">Connect theory to practice</p><h2>Clinical skills corner</h2></div>
+        <p>Use structured learning guides to prepare for supervised skills practice.</p>
+      </div>
+      <div class="skills-grid">
+        <div class="skill-item"><span>01</span><div><h3>Vital signs</h3><p>Temperature, pulse, respiration, blood pressure and oxygen saturation.</p></div><b>↗</b></div>
+        <div class="skill-item"><span>02</span><div><h3>Patient assessment</h3><p>Communication, observation and a systematic assessment approach.</p></div><b>↗</b></div>
+        <div class="skill-item"><span>03</span><div><h3>Infection prevention</h3><p>Hand hygiene, personal protective equipment and safe environments.</p></div><b>↗</b></div>
+        <div class="skill-item"><span>04</span><div><h3>Basic clinical procedures</h3><p>Understand the purpose, preparation and safety principles of procedures.</p></div><b>↗</b></div>
+      </div>
+      <p class="safety-note"><b>Clinical safety:</b> These resources are for education, not a substitute for accredited training, local protocols or supervision by a qualified clinical instructor. Never perform a procedure on a patient based only on a website lesson.</p>
+    </section>
+
+    <section class="quiz-section" id="quiz">
+      <div class="quiz-copy"><p class="eyebrow">Check what you know</p><h2>Small steps.<br>Stronger knowledge.</h2><p>Try a sample question and read the explanation. More subject-specific quizzes can be added as the platform grows.</p></div>
+      <div class="quiz-card">
+        <p class="quiz-label">SAMPLE QUESTION · FOUNDATIONS</p>
+        <h3>Which of the following is a commonly used method for measuring body temperature?</h3>
+        <div id="quizOptions" class="quiz-options">
+          <button data-answer="false">Stethoscope</button>
+          <button data-answer="true">Thermometer</button>
+          <button data-answer="false">Sphygmomanometer</button>
+        </div>
+        <p id="quizFeedback" class="quiz-feedback" aria-live="polite">Choose an answer to see feedback.</p>
+      </div>
+    </section>
+
+    <section class="about-section" id="about">
+      <div><p class="eyebrow">Our purpose</p><h2>Helping healthcare students grow, wherever they are.</h2></div>
+      <p>NurseLearn Hub is an independent educational project designed to make healthcare learning clearer and more accessible. We aim to support students across nursing, midwifery, medicine and allied health disciplines.</p>
+    </section>
+
+    <section class="launch-banner" id="coming-soon">
+      <div><p class="eyebrow">The learning journey starts here</p><h2>Build your knowledge, one lesson at a time.</h2><p>New lessons, practical guides and quizzes will be added as the platform develops.</p></div>
+      <a class="button light" href="#learn">Browse subjects ↑</a>
+    </section>
+  </main>
+
+  <footer>
+    <a class="brand footer-brand" href="#"><span class="brand-mark">N+</span><span>NurseLearn <b>Hub</b></span></a>
+    <p>© <span id="year"></span> NurseLearn Hub. An independent educational project.</p>
+    <p class="footer-small">Educational information only. Always follow your institution's teaching, current clinical guidelines and local scope-of-practice requirements.</p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
