@@ -1,26 +1,27 @@
-# NurseLearn Hub — starter website
+# NurseLearn Hub — student registration and login
 
-This is a responsive, static first version of NurseLearn Hub.
+This update adds Supabase email/password authentication to the existing static GitHub Pages website.
 
 ## Files
-- `index.html` — page content and structure
-- `styles.css` — responsive visual design
-- `script.js` — mobile menu, subject search and sample quiz
+- `index.html` — website structure and registration/login forms
+- `styles.css` — responsive styling
+- `script.js` — Supabase Auth integration
 
-## Run it
-Open `index.html` in a browser. No build tools or paid services are required.
+## Security
+The frontend contains only the Supabase project URL and the **publishable** key. Never add a Supabase secret key, service-role key, or database password to these files. Supabase Auth manages passwords; this website does not store passwords in a database or browser storage.
 
-## Publish it free with GitHub Pages
-1. Create or sign in to a GitHub account.
-2. Create a new **public** repository named `nurselearn-hub`.
-3. Upload `index.html`, `styles.css` and `script.js` to the repository root.
-4. Open the repository's **Settings → Pages**.
-5. Under Build and deployment, choose **Deploy from a branch**, select `main` and `/ (root)`, then Save.
-6. Wait for GitHub Pages to publish the site. The address will look like `https://YOUR-USERNAME.github.io/nurselearn-hub/`.
+## Publish on GitHub Pages
+Replace the existing three files at the root of the `nurselearn-hub` repository with these versions, then commit the changes. Keep `README.md` if you prefer; replacing it is optional.
 
-## Important before launch
-- Replace placeholder links and add reviewed lesson content.
-- Add a privacy policy and terms before collecting user information.
-- Do not publish identifiable patient information or copyrighted books/questions without permission.
-- Clinical material must be reviewed by qualified educators and aligned with current local guidelines. This site is educational and is not a substitute for supervised clinical training.
-- Google Fonts are loaded from an external service; the site still works with fallback fonts if unavailable.
+## Supabase settings
+In Authentication → URL Configuration:
+- Site URL: `https://laushi994.github.io/nurselearn-hub/`
+- Redirect URL: `https://laushi994.github.io/nurselearn-hub/**`
+
+Email confirmation should remain enabled for real student accounts. After registration, students should open the confirmation email and follow its link before signing in. Supabase's default email service may have sending limits during testing.
+
+## Current scope
+This version supports account registration, email confirmation redirect, sign-in, persistent sessions, a basic signed-in student welcome screen and sign-out. It does not yet create a separate profile table or learning-progress database. Those will be added only after the authentication flow is tested.
+
+## Educational safety
+Clinical learning content is for education and must not replace qualified supervision, institutional instruction or local clinical protocols.
