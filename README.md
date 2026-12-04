@@ -1,27 +1,25 @@
-# NurseLearn Hub — student registration and login
+# NurseLearn Hub — student programmes and dashboard
 
-This update adds Supabase email/password authentication to the existing static GitHub Pages website.
+## What's included
+- Student registration with healthcare programme selection
+- An optional custom programme field for students selecting "Other healthcare programme"
+- Email confirmation and sign-in using Supabase Auth
+- A basic student dashboard showing name, email and programme
+- A `profiles` table with Row Level Security policies
+- Placeholder cards for lessons, CBT, progress and clinical skills
 
-## Files
-- `index.html` — website structure and registration/login forms
-- `styles.css` — responsive styling
-- `script.js` — Supabase Auth integration
+## Deployment order
+1. In Supabase Dashboard, open SQL Editor and run the complete contents of `setup.sql`.
+2. Replace `index.html`, `styles.css` and `script.js` in the root of the GitHub repository.
+3. Commit directly to the `main` branch and wait for GitHub Pages to publish.
+4. Open the site and sign in with the existing confirmed student account. The profile row is created the first time the student signs in after the database table is ready.
+
+## Supabase URL configuration
+Site URL: `https://laushi994.github.io/nurselearn-hub/`
+Redirect URL: `https://laushi994.github.io/nurselearn-hub/**`
 
 ## Security
-The frontend contains only the Supabase project URL and the **publishable** key. Never add a Supabase secret key, service-role key, or database password to these files. Supabase Auth manages passwords; this website does not store passwords in a database or browser storage.
+The browser code contains only the Supabase project URL and publishable key. Never expose a secret/service-role key or database password. RLS restricts each authenticated student to their own profile row. Passwords are handled by Supabase Auth and are not stored in the profiles table.
 
-## Publish on GitHub Pages
-Replace the existing three files at the root of the `nurselearn-hub` repository with these versions, then commit the changes. Keep `README.md` if you prefer; replacing it is optional.
-
-## Supabase settings
-In Authentication → URL Configuration:
-- Site URL: `https://laushi994.github.io/nurselearn-hub/`
-- Redirect URL: `https://laushi994.github.io/nurselearn-hub/**`
-
-Email confirmation should remain enabled for real student accounts. After registration, students should open the confirmation email and follow its link before signing in. Supabase's default email service may have sending limits during testing.
-
-## Current scope
-This version supports account registration, email confirmation redirect, sign-in, persistent sessions, a basic signed-in student welcome screen and sign-out. It does not yet create a separate profile table or learning-progress database. Those will be added only after the authentication flow is tested.
-
-## Educational safety
-Clinical learning content is for education and must not replace qualified supervision, institutional instruction or local clinical protocols.
+## Current limits
+This is an early student dashboard. Lessons, CBT question banks, progress tracking and administrative content publishing are not connected yet. Clinical material should be reviewed by qualified educators and must not replace supervised training or local protocols.
